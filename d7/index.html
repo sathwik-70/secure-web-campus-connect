@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h3>Registration form</h3>
+
+            <form action="/register" method="post">
+
+               <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="Enter your email address" required>
+                <br>
+
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name" placeholder="Enter your name" required>
+                <br>
+
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password" placeholder="Enter your password" required>
+                <br>
+
+                <label>Gender:</label>
+                <input type="radio" name="gender" id="male" value="male">
+                <label for="male">Male</label>
+                <input type="radio" name="gender" id="female" value="female">
+                <label for="female">Female</label>
+                <br>
+
+                <label>Interested in:</label>
+                <input type="checkbox" name="interests" id="java" value="java">
+                <label for="java">Java</label>
+                <input type="checkbox" name="interests" id="c" value="c">
+                <label for="c">C</label>
+                <input type="checkbox" name="interests" id="cpp" value="cpp">
+                <label for="cpp">C++</label>
+                <br>
+
+                <label for="dob">Date of birth:</label>
+                <input type="date" name="dateofbirth" id="dob">
+                <br>
+
+                <button type="submit">Submit</button>
+            </form>
+
+        </main>
+</body>
+</html>

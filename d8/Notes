@@ -1,0 +1,15 @@
+React
+- A javaScript library for building user interfaces from componenets.
+-- declarative
+-- component based
+-- Learn once
+
+
+
+commands 
+
+npm install react
+npm create vite@latest myapp -- --template react
+cd myapp
+npm install
+npm run dev

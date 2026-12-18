@@ -1,0 +1,23 @@
+make an arrow function for multiplication
+
+create a function that uses a  keyword function that takes a string as argument and returns the number of vowels in the string.
+
+function to execute for each element in the array
+
+we are given marks of array of students filter out the marks of students who scored 90+.
+
+Take a number as input from user and create an array of 1-n, use the reduce method to calculate the sum&product of all numbers in the array.
+
+
+properties
+
+
+
+prompt the user to enter their full name, generate a username for them based on the input.
+---- start username with @ followed by their full name, and ending with full name length
+
+
+create an array to store companies(5) 
+-- remove the 1st company from array
+-- remove uber and add ola in its place
+-- add amazon at the end
